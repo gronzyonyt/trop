@@ -3,8 +3,9 @@
 # The save loads at the same spot every time, so runs of the same build and settings are comparable.
 #   powershell -File tools\bench-run.ps1 -Name fg-off -Seconds 360
 # -CardTimes: the card's time by what ran, in play.log (LARP_CARD_TIMES, slower while on; for finding the cost only).
-param([Parameter(Mandatory)][string]$Name, [int]$Seconds = 360, [string]$Play = (Split-Path $PSScriptRoot), [switch]$CardTimes)
+param([Parameter(Mandatory)][string]$Name, [int]$Seconds = 360, [string]$Play, [switch]$CardTimes)
 $ErrorActionPreference = 'Stop'
+if (-not $Play) { $Play = Split-Path $PSScriptRoot }   # not in param(): PowerShell 5.1 has no $PSScriptRoot there yet
 $bench = Join-Path $Play 'bench'
 New-Item -ItemType Directory -Force $bench | Out-Null
 if (Get-Process larp -ErrorAction SilentlyContinue | Where-Object Path -like "$Play\*") { throw 'the game is already running' }
