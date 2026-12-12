@@ -1,0 +1,27 @@
+# Only the source and the launcher are published. Everything else in this folder stays on this PC:
+# the game's saves, settings and caches, logs, programs, other people's files, backups and notes.
+/*
+!/.gitattributes
+!/.gitignore
+!/LICENSE.txt
+!/README.md
+!/*.cmd
+!/controls.example.ini
+!/options.ini
+!/user.ps1
+!/bin/
+/bin/*
+!/bin/*.ps1
+!/bin/display.cs
+!/source/
+/source/target/
+!/tools/
+
+*.bak
+*.dll
+*.dxil
+*.exe
+*.log
+*.pdb
+*.zip
+__pycache__/

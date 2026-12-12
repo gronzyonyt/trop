@@ -1,0 +1,22 @@
+# OurPort bench: past the account picker, the title screen and its menu (A), then nothing.
+15s press A
+18s press A
+21s press A
+24s press A
+27s press A
+30s press A
+33s press A
+36s press A
+39s press A
+42s press A
+45s press A
+48s press A
+51s press A
+54s press A
+57s press A
+60s press A
+63s press A
+66s press A
+69s press A
+72s press A
+75s press A
